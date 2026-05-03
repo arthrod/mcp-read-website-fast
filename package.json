@@ -53,7 +53,7 @@
     "@just-every/crawl": "^1.0.8",
     "@modelcontextprotocol/sdk": "^1.17.4",
     "commander": "^14.0.0",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/jsdom": "^21.1.7",
